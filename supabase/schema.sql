@@ -1,0 +1,2 @@
+-- Moved: schema, constraints, indexes and triggers live in supabase/migrations/0001_schema.sql.
+-- Run migrations in filename order instead of executing this file.

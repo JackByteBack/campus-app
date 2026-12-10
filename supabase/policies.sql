@@ -1,0 +1,4 @@
+-- Moved: RLS policies and authorization helpers live in supabase/migrations/0002_policies.sql.
+-- Security-definer RPCs live in supabase/migrations/0003_functions.sql.
+-- Storage policies live in supabase/migrations/0004_storage.sql.
+-- Local policy verification: scripts/test-rls.sh
